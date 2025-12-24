@@ -1,0 +1,11 @@
+import java.util.Scanner;
+  public class Area{
+          public static void main (String args[]){
+              Scanenr sc = new Scanner (System.in);
+                System.out.prinltn("Enter the valur=e if radius :");
+                float radius = sc.nextfloat();
+                float area = 3.14*radius*radius;
+                System.out.println(Area);
+              }
+          }
+  
